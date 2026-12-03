@@ -20,7 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: this license covers only the source code (`server.js`, `index.html`). The
-background photo `image.png` is not part of the licensed work: it is a camera
-frame from a workplace and its rights are not granted here. The `ws` npm
-package keeps its own (MIT) license.
+Note: this license covers only the source code (`server.js`, `index.html`).
+The optional arena backgrounds `image.png` and `image-liveview.png` are not
+distributed with this repository and are not part of the licensed work. The
+`ws` npm package keeps its own (MIT) license.

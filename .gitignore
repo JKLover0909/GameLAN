@@ -4,5 +4,6 @@ node_modules/
 !.env.example
 *.log
 .DS_Store
-# Local-only arena background (internal screenshot, not published)
+# Local-only arena backgrounds (workplace camera frames, not published)
+image.png
 image-liveview.png
